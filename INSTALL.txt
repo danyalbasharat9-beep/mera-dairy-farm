@@ -1,19 +1,14 @@
 MERA DAIRY FARM — MOBILE VERSION
 
 Included:
-- index.html: the dairy farm app
+- index.html: dairy farm app
 - manifest.webmanifest: installable app settings
 - service-worker.js: offline app shell caching
 - farm-icon.svg: home-screen icon
 
-How to install on Samsung Android:
-1. Upload these files to a secure HTTPS website (for example, a static site host). Keep all files in the same folder.
-2. Open the website URL in Chrome on your Samsung A17.
-3. Open Chrome's ⋮ menu and choose "Install app" or "Add to Home screen".
-4. Confirm. The Dairy Farm icon will appear on your home screen.
+Install on Samsung Android:
+1. Upload these files to an HTTPS website.
+2. Open the site in Chrome.
+3. Choose Install app or Add to Home screen.
 
-Important:
-- This ZIP is a web-app package, not an APK.
-- Installation and offline caching require HTTPS hosting (or localhost); opening index.html directly from the file manager does not enable PWA installation.
-- Animal records and uploaded photos are stored in this browser on this phone. Export a backup regularly; clearing browser data can erase records.
-- The app begins with empty records.
+Your records and photos are stored in this browser. Export backups regularly.
