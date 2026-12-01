@@ -1,0 +1,19 @@
+{
+  "name": "Mera Dairy Farm - میرا ڈیری فارم",
+  "short_name": "Dairy Farm",
+  "description": "Manage animals, milk, pregnancy, baby care, and farm finances.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f7f1",
+  "theme_color": "#173d2d",
+  "icons": [
+    {
+      "src": "./farm-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
